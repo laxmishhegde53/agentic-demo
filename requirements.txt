@@ -1,0 +1,2 @@
+# Keep dependencies minimal for a reliable demo
+pydantic>=2.0

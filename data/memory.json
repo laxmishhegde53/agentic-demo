@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "id": "ev-1",
+      "title": "EV market snapshot (demo data)",
+      "text": "Global EV sales (demo): 2022=10.5M, 2023=14.0M. Major drivers: policy support, battery cost declines, expanding charging networks. Risks: supply chain volatility, grid constraints, affordability."
+    },
+    {
+      "id": "ev-2",
+      "title": "Regional notes (demo data)",
+      "text": "China leads volume; Europe strong policy-led adoption; US growing with incentives. Commercial fleets are a near-term wedge in many markets."
+    },
+    {
+      "id": "ev-3",
+      "title": "Competitive dynamics (demo data)",
+      "text": "Competition intensifying: OEM price cuts, new entrants, vertical integration in batteries. Differentiators: software, charging ecosystem, manufacturing scale."
+    }
+  ]
+}
